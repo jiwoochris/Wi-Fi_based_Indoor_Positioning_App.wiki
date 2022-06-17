@@ -20,8 +20,7 @@ What datas that we have to get?
 1. GET & LEARN DATA
 - How to build a Fingerprinting database?
   - Discuss how to collect RSSI from peripheral APs
-> 여기에 다이어그램 넣기
-  - Discuss how to build data column
+
 
 
 *Database name : wifip.db*
@@ -64,17 +63,19 @@ What datas that we have to get?
 2. Find LOCATION with dataset
 ### Complementary points
 - 자이로센서로 휴대폰 pitch,roll,yaw값 일정하게 유지 -> impossible
-- 센서 추가: 고도값으로 층수 확인
-> 여기에 설명추가!!
+- 센서 추가: 고도값으로 층수 확인 ->고도센서 (기압센서)
+
 
 # week 3 
 
 ## Progress
 ### Data Positioning
 1. GET & LEARN DATA
-> data 수집 ->최종 fingerprinting survey 
+> data 수집 ->최종 fingerprinting survey & Data Anlaysis for Firebase
 2. Find LOCATION with dataset
 ### Complementary points
+> Accuracy is not enough high
+> Is Sensor values are meaningful?
 
 
 # week 4 
@@ -82,5 +83,8 @@ What datas that we have to get?
 ## Progress
 ### Data Positioning
 1. GET & LEARN DATA
+> Data Preprocessing with python (Pandas, sqlite, numpy library)
+> Data Storage In Firebase
 2. Find LOCATION with dataset
 ### Complementary points
+> Android SDK should be updated to use wifiManger frequently
